@@ -1,0 +1,20 @@
+{
+  "city_population_worldpop": 11282571.068991821,
+  "facilities": {
+    "Wildberries": {
+      "retained": 4568,
+      "outside_city": 777,
+      "merged": 7
+    },
+    "Ozon": {
+      "retained": 5265,
+      "outside_city": 868,
+      "merged": 100
+    },
+    "Яндекс Маркет": {
+      "retained": 1425,
+      "outside_city": 260,
+      "merged": 41
+    }
+  }
+}

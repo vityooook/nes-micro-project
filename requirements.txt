@@ -1,0 +1,7 @@
+matplotlib==3.10.0
+numpy==1.26.4
+osmium==4.3.2
+pyproj==3.7.2
+rasterio==1.4.4
+scipy==1.15.1
+shapely==2.2.0

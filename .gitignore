@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+.venv/
+*.aux
+*.out
+*.log
+repository.tex

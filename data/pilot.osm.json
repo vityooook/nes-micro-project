@@ -1,0 +1,12 @@
+{
+  "source_url": "https://download.bbbike.org/osm/bbbike/Moscow/Moscow.osm.pbf",
+  "source_date": "2026-11-28T00:00:00Z",
+  "bounds": [
+    37.64,
+    55.58,
+    37.85,
+    55.71
+  ],
+  "source_sha256": "844b07ae567c1b400874bf1c4d69dde018dfb8499d70c32833032571b7ab0974",
+  "clip_sha256": "19f6af583190a7283c8dbf2860d2fe8f33e7bd239bf87c977defa14148eeacaf"
+}

@@ -1,0 +1,88 @@
+{
+  "people_included": 241188.9895718135,
+  "weighted_mean_euclid_m": 186.74545688662465,
+  "weighted_mean_walk_m": 320.4132578129938,
+  "weighted_share_wb_changed_after_routing": 24.871578697178432,
+  "metro_eligible_pct": {
+    "800": 36.93496122993055,
+    "1000": 50.105952079937396,
+    "1200": 59.404133792213905
+  },
+  "metro_effective_exits": 21,
+  "brands_in_range_pct": {
+    "500": {
+      "0_brands": 9.24727678659859,
+      "1_brands": 2.622127455135299,
+      "2_brands": 23.57892783265587,
+      "3_brands": 64.55166792561023
+    },
+    "1000": {
+      "0_brands": 3.433749470515064,
+      "1_brands": 0.02325754728455761,
+      "2_brands": 1.7271581218439431,
+      "3_brands": 94.81583486035643
+    }
+  },
+  "network_coverage_pct": {
+    "Wildberries": {
+      "500": 88.43913367588661,
+      "1000": 96.54535300289277
+    },
+    "Ozon": {
+      "500": 88.70951269679544,
+      "1000": 96.54496929083034
+    },
+    "Яндекс Маркет": {
+      "500": 66.2863405245957,
+      "1000": 94.83475607831866
+    }
+  },
+  "pooled_presence_pct": {
+    "Wildberries": 43.483979802338574,
+    "Ozon": 47.860052311029754,
+    "Яндекс Маркет": 8.65596788663167
+  },
+  "people_source": 242819.42255533673,
+  "cells": 3574,
+  "graph_nodes": 113062,
+  "graph_edges": 133064,
+  "candidate_count": 99,
+  "buffer_m": 2400,
+  "snap_m": 100,
+  "grid_m": 200,
+  "osm_date": "2026-11-28T00:00:00Z",
+  "residential_candidate_screen": true,
+  "occupancy_screen": true,
+  "anchors_before_occupancy": 457,
+  "residential_demand_screen": false,
+  "extra_pvz": null,
+  "city": {
+    "city_population_worldpop": 11282571.068991821,
+    "facilities": {
+      "Wildberries": {
+        "retained": 4568,
+        "outside_city": 777,
+        "merged": 7
+      },
+      "Ozon": {
+        "retained": 5265,
+        "outside_city": 868,
+        "merged": 100
+      },
+      "Яндекс Маркет": {
+        "retained": 1425,
+        "outside_city": 260,
+        "merged": 41
+      }
+    }
+  },
+  "pilot_brand_counts": {
+    "Wildberries": 140,
+    "Ozon": 178,
+    "Яндекс Маркет": 39
+  },
+  "pilot_districts": {
+    "Братеево": 63861.408638181165,
+    "Марьино": 178958.01391715556
+  }
+}
