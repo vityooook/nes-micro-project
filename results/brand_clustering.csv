@@ -1,0 +1,13 @@
+sample,points_total,brand,brand_points,neighbor,alternative,observed_m,null_median_m,extreme_draws,p_one_sided,p_bonferroni,permutations,seed
+all_points,358,Wildberries,140,same_brand,greater,178.887,115.526,0,0.001,0.006,999,20261112
+all_points,358,Wildberries,140,other_brand,less,32.934,74.497,0,0.001,0.006,999,20261112
+all_points,358,Ozon,178,same_brand,greater,136.411,96.416,0,0.001,0.006,999,20261112
+all_points,358,Ozon,178,other_brand,less,55.331,94.608,0,0.001,0.006,999,20261112
+all_points,358,Яндекс Маркет,40,same_brand,greater,364.387,254.085,5,0.006,0.036,999,20261112
+all_points,358,Яндекс Маркет,40,other_brand,less,18.995,45.22,0,0.001,0.006,999,20261112
+walk_connected,357,Wildberries,140,same_brand,greater,178.887,115.182,0,0.001,0.006,999,20261112
+walk_connected,357,Wildberries,140,other_brand,less,32.934,74.497,0,0.001,0.006,999,20261112
+walk_connected,357,Ozon,178,same_brand,greater,136.411,96.097,0,0.001,0.006,999,20261112
+walk_connected,357,Ozon,178,other_brand,less,55.331,94.625,0,0.001,0.006,999,20261112
+walk_connected,357,Яндекс Маркет,39,same_brand,greater,364.387,256.558,4,0.005,0.03,999,20261112
+walk_connected,357,Яндекс Маркет,39,other_brand,less,18.98,45.658,1,0.002,0.012,999,20261112

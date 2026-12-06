@@ -5,3 +5,5 @@ __pycache__/
 *.out
 *.log
 repository.tex
+
+reports/model_report.pdf
